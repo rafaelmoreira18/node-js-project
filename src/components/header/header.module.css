@@ -1,0 +1,12 @@
+.header{
+    color: aliceblue;
+}
+
+.header a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.header a:hover{
+    color: rgb(136, 174, 0);
+}
